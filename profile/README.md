@@ -1,109 +1,62 @@
-# 👋 Hi, I'm Tusshar Lingagiri  
+# 👋 Hi, I'm Tusshar Lingagiri
 
-![Python](https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white)  ![PyTorch](https://img.shields.io/badge/PyTorch-EE4C2C?style=for-the-badge&logo=pytorch&logoColor=white)  ![TensorFlow](https://img.shields.io/badge/TensorFlow-FF6F00?style=for-the-badge&logo=tensorflow&logoColor=white)  ![React](https://img.shields.io/badge/React-20232A?style=for-the-badge&logo=react&logoColor=61DAFB)   ![Open To Work](https://img.shields.io/badge/Open%20to-AI/ML%20Internships-brightgreen?style=for-the-badge)  
+![Python](https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white)
+![C++](https://img.shields.io/badge/C++-00599C?style=for-the-badge&logo=cplusplus&logoColor=white)
+![PyTorch](https://img.shields.io/badge/PyTorch-EE4C2C?style=for-the-badge&logo=pytorch&logoColor=white)
+![LangGraph](https://img.shields.io/badge/LangGraph-1C3C3C?style=for-the-badge&logo=langchain&logoColor=white)
+![Docker](https://img.shields.io/badge/Docker-2496ED?style=for-the-badge&logo=docker&logoColor=white)
+![AWS EC2](https://img.shields.io/badge/AWS%20EC2-FF9900?style=for-the-badge&logo=amazonaws&logoColor=white)
 
-🎓 3rd-Year Software Engineering & Electronics Student  
-📍 University of Glasgow | James Watt School of Engineering  
-🧠 Passionate about **AI/ML, Generative AI, Quantum Cryptography, Blockchain, and Fintech**  
+🎓 **Final-Year BEng Electronics & Software Engineering** · University of Glasgow *(Graduating May 2027)*  
+💻 **Software Engineer** · Python, C++, C, Systems  
+📍 **Glasgow, UK** · Open to 2027 graduate software engineering roles worldwide  
 
----
-
-## 🔭 What I Have Worked On  
-
-- 🤝 **Mentor Matcher** | *React, Node.js, MongoDB* | *JPMorgan Hackathon*  
-  Built a full-stack mentorship platform in 48 hours with a **real-time ML-based matching algorithm**.  
-
-- 🧾 **End-to-End NLP Pipeline: Sentiment Analysis** | [GitHub](https://github.com/tussharlingagiri/sentiment-analysis-comparison)  
-  - Benchmarked **8 ML models** (SVM, LSTM, GRU, RNN, DistilBERT) on **440+ reviews**  
-  - Achieved **87.3% accuracy** with optimized SVM (outperforming fine-tuned BERT)  
-  - Built **Streamlit app** for interactive live model comparison  
-
-- ⚖️ **Sentiment Analysis Showdown (LogReg vs Neural Nets)** | [GitHub](https://github.com/tussharlingagiri/sentiment-analysis-showdown)  
-  - Interactive Streamlit app comparing **Logistic Regression vs Neural Nets**  
-  - Added **SMOTE balancing**, confidence scoring, and live predictions  
-
-- 💼 **Employee Turnover Predictor** | [GitHub](https://github.com/tussharlingagiri/EmployeeTurnoverPredictor)  
-  - Elastic Net Logistic Regression with **10-fold CV & F1 optimization**  
-  - Provided **attrition probabilities & HR insights**  
-
-- 📉 **Tech Churn Prediction** | [GitHub](https://github.com/tussharlingagiri/Tech-Churn-Prediction)  
-  - Customer churn detection using **Decision Tree Classifier**  
-  - Preprocessing, feature engineering, and churn visualization  
-
-- 🚖 **AI Taxi Predictor** | [GitHub](https://github.com/tussharlingagiri/AITaxiPredictor)  
-  - Predicted **NYC taxi trip durations** with regression + geospatial features  
-  - Developed interpretable **“what-if” scenario analysis**  
-
-- 🚰 **Water Quality Multi-task NN** | [GitHub](https://github.com/tussharlingagiri/WaterQualityMultiTaskNN)  
-  - Multi-task PyTorch NN predicting **WQI (regression)** + classifying categories  
-  - Achieved **R² = 0.9999**, enabling **environmental monitoring**  
-
-- 🧠 **Connect 4 Minimax AI** | [GitHub](https://github.com/tussharlingagiri/connect4-minimax-ai)  
-  - Designed **AI player** using Minimax algorithm with modular heuristics  
-  - Future-ready for **Reinforcement Learning integration**  
-
-- 🏛️ **SV Banquet Halls Website**  
-  - Fully responsive **event venue site** for a Hyderabad-based client  
+I build production software systems spanning **agentic retrieval**, **ML evaluation**, and **low-level systems code**. Currently a **Software Engineering Intern at J.P. Morgan** (Asset & Wealth Management, Glasgow, Summer 2026), returning for the **Graduate Software Engineer programme in September 2027**.
 
 ---
 
-## 📚 What I'm Learning  
+## 🛠️ What I Work On
 
-- 🧠 **GenAI Pinnacle Plus Program (Analytics Vidhya, In Progress – 2025)**  
-  300+ hour intensive program with **50 projects (beginner → advanced)**.  
-  - Generative AI & Agentic AI systems  
-  - LLMs & RAG pipelines (LangChain, AutoGen, CrewAI, LangGraph)  
-  - Model fine-tuning (PEFT, DreamBooth, ControlNet)  
-  - Full-stack GenAI deployment with **Streamlit & APIs**  
+- 📊 **Financial Analyst Agent**  
+  Corrective RAG system (*LangGraph, Qdrant, Neo4j, FinBERT, MCP, Docker, AWS EC2*) that grades retrieved passages, rewrites weak queries, and combines dense + graph retrieval instead of answering blindly.
 
-- 🎓 **Coursera AI/ML Specializations**  
-  - Machine Learning – Stanford University  
-  - Convolutional Neural Networks – DeepLearning.AI  
-  - Advanced Learning Algorithms and Prompt Engineering  
-  - Deep Learning with **TensorFlow & PyTorch**  
+- 🩺 **Multi-Agent Healthcare Triage Assistant**  
+  Multi-agent clinical triage workflow (*LangGraph, Qdrant, Ollama, FastAPI, AWS EC2*) paired with GPU cost tooling for practical deployment.
 
-- 💹 **Quantitative Finance & Option Pricing**  
-  - Exploring QuantLib for algorithmic trading  
-  - Python-driven financial modeling & derivatives pricing  
+- 🏢 **Company Distress Prediction Engine**  
+  PyTorch system predicting UK SME insolvency **12 months ahead** (*temporal fusion + survival + FinBERT + GNN*), complete with SHAP attributions and local LLM explanations.
+
+- 🎓 **Dissertation: From Guesswork to Ground Truth**  
+  Researching LLM reliability by scoring model reasoning traces directly against hand-built reference reasoning graphs.
+
+- 🧾 **NLP Text Classification Benchmark**  
+  Benchmarked **8 classifiers** across **440 reviews**; **TF-IDF + SVM** achieved **87.3%** accuracy, outperforming fine-tuned BERT and DistilBERT.
 
 ---
 
-## 💼 Recent Experience  
+## 🧰 Core Skills
 
-- **JPMorgan Chase**  
-  *Software Engineer Spring Intern (Apr 2025)*  
-  Participated in **Code for Good Hackathon**, building ML-powered solutions for social impact.  
-
-- **Forage Virtual Internship – JPMorgan**  
-  Simulated fintech & API engineering projects in an agile environment.  
-
----
-
-## 🧰 Tech Stack  
-
-**Languages:** Python, Java, JavaScript, C++  
-**Frameworks:** React, Node.js, Express, TensorFlow, PyTorch, Scikit-learn  
-**Tools:** Git, GitHub, MongoDB, Vite, Figma, Firebase  
-**Cloud/Infra:** AWS, Render, Netlify, Heroku  
+| Category | Technologies & Focus Areas |
+| :--- | :--- |
+| **Languages** | Python, C++, C, Java, JavaScript, Haskell |
+| **CS Fundamentals** | Data Structures & Algorithms, Operating Systems, Concurrency (`pthreads`), Networking (TCP, TLS 1.3, QUIC) |
+| **ML / LLM** | PyTorch, TensorFlow, scikit-learn, Hugging Face, LangGraph, RAG, Qdrant, Neo4j, MCP, LLM Evaluation |
+| **Engineering** | FastAPI, REST, Docker, AWS EC2, Git, Linux, CI |
 
 ---
 
-## 📜 Certifications  
+## 💼 Experience
 
-- ✅ [Machine Learning – Stanford University](https://coursera.org/share/V2436I2F7MR5)  
-- ✅ [Convolutional Neural Networks – DeepLearning.AI](https://coursera.org/share/ZCA9MEJKSYM1)  
-- ✅ Advanced Learning Algorithms – DeepLearning.AI  
-- ✅ Regression & Classification, Supervised Learning, and more  
+- **J.P. Morgan — Software Engineering Intern** *(Asset & Wealth Management, Glasgow · Jun–Aug 2026)*  
+  Built internal AI/LLM tooling while working across Agile sprints, code reviews, automated testing, and CI pipelines. **Graduate return offer for September 2027.**
 
----
-
-## 🌐 Connect With Me  
-
-- 💼 [LinkedIn](https://www.linkedin.com/in/tussharlingagiri)  
-- 📧 tussharlion@gmail.com  
-- 📱 +44 7466 333431  
-- 🌍 Based in Glasgow, UK | Open to **ML/AI Internships globally**  
+- **J.P. Morgan — Spring Intern & Code for Good Hackathon** *(Apr 2025)*  
+  Developed a machine learning solution for a non-profit partner during a high-pace social impact hackathon.
 
 ---
 
-> 💡 “I like solving real-world problems using code, and building things that matter.”  
+## 🌐 Connect With Me
+
+- 💼 **LinkedIn:** [linkedin.com/in/tussharlingagiri](https://www.linkedin.com/in/tussharlingagiri)
+- 📧 **Email:** [tussharlion@gmail.com](mailto:tussharlion@gmail.com)
+- 🌍 **Location:** Glasgow, UK · Open to **2027 graduate software engineering roles worldwide**
