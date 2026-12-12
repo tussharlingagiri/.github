@@ -11,7 +11,7 @@
 🎓 **Final-Year BEng Electronics & Software Engineering** · University of Glasgow *(Graduating May 2027)*  
 📍 **Glasgow, UK** · Open to 2027 graduate software engineering roles worldwide  
 
-I work mainly in **Python, C++, and C**, and I'm interested in how software behaves close to the hardware as well as at the application layer. I spent summer 2026 as a **Software Engineering Intern at J.P. Morgan** in Glasgow (Asset & Wealth Management), working on internal AI tooling with the team — Agile sprints, code reviews, testing, and CI. I'll be returning there for the **Graduate Software Engineer programme in September 2027**.
+I work mainly in **Python, C++, and C**, AI/ML, RAG, MCP, LLMs and I'm interested in how software behaves close to the hardware as well as at the application layer. I spent summer 2026 as a **Software Engineering Intern at J.P. Morgan** in Glasgow (Asset & Wealth Management), working on internal AI tooling with the team — Agile sprints, code reviews, testing, and CI. I'll be returning there for the **Graduate Software Engineer programme in September 2027**.
 
 ---
 
