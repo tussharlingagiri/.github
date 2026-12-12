@@ -11,7 +11,7 @@
 💻 **Software Engineer** · Python, C++, C, Systems  
 📍 **Glasgow, UK** · Open to 2027 graduate software engineering roles worldwide  
 
-I build production software systems spanning **agentic retrieval**, **ML evaluation**, and **low-level systems code**. Currently a **Software Engineering Intern at J.P. Morgan** (Asset & Wealth Management, Glasgow, Summer 2026), returning for the **Graduate Software Engineer programme in September 2027**.
+I build production software systems spanning **agentic retrieval**, **ML evaluation**, and **low-level systems code**. **Software Engineering Intern at J.P. Morgan Summer 2026** (Asset & Wealth Management, Glasgow, Summer 2026), returning for the **Graduate Software Engineer programme in September 2027**.
 
 ---
 
