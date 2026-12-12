@@ -25,4 +25,47 @@ I work mainly in **Python, C++, and C**, and I'm interested in how software beha
   LangGraph multi-agent workflow for clinical triage using *Qdrant, Ollama, and FastAPI* on *AWS EC2*, with tooling to keep GPU costs under control in deployment.
 
 - 🏢 **Company Distress Prediction Engine**  
-  PyTorch model that flags UK SME
+  PyTorch model that flags UK SMEs at risk of insolvency **12 months ahead**, combining a temporal fusion model with survival analysis, FinBERT, and a GNN. SHAP and a local LLM are used to explain the predictions.
+
+- 🎓 **Dissertation — From Guesswork to Ground Truth**  
+  My final-year dissertation: scoring LLM reasoning traces against hand-built reference reasoning graphs to measure where the reasoning actually goes wrong, not just whether the final answer is right.
+
+- 🧾 **NLP Text Classification Benchmark**  
+  Benchmarked **8 classifiers** on **440 reviews**. TF-IDF with SVM came out best at **87.3%**, ahead of fine-tuned BERT and DistilBERT — a useful reminder that the simpler model sometimes wins.
+
+### Embedded & Hardware
+- 🔌 **Arduino Sensor Logger (C)**  
+  Embedded C project reading an analog sensor on a non-blocking timing loop, smoothing the signal with a moving-average ring buffer, logging to serial as CSV, and driving an LED when readings cross a threshold.
+
+- ⚡ **FPGA Moving-Average Filter (Verilog)**  
+  The same moving-average idea implemented in hardware: an 8-sample filter in Verilog using a running sum and shift-based division, checked with a self-checking testbench.
+
+---
+
+## 🧰 Skills
+
+| Category | Technologies & Focus Areas |
+| :--- | :--- |
+| **Languages** | Python, C++, C, Java, JavaScript, Haskell |
+| **Fundamentals** | Data Structures & Algorithms, Operating Systems, Concurrency (`pthreads`), Networking (TCP, TLS 1.3, QUIC) |
+| **Electronics** | Arduino, FPGA Development, Embedded C/C++ |
+| **ML / LLM** | PyTorch, TensorFlow, scikit-learn, Hugging Face, LangGraph, RAG, Qdrant, Neo4j, MCP, LLM Evaluation |
+| **Engineering** | FastAPI, REST, Docker, AWS EC2, Git, Linux, CI |
+
+---
+
+## 💼 Experience
+
+- **J.P. Morgan — Software Engineering Intern** *(Asset & Wealth Management, Glasgow · Jun–Aug 2026)*  
+  Internal AI/LLM tooling; Agile, code review, testing, CI. Graduate return offer, Sep 2027.
+
+- **J.P. Morgan — Spring Intern, Code for Good** *(Apr 2025)*  
+  Built an ML solution for a non-profit partner during the hackathon.
+
+---
+
+## 🌐 Connect
+
+- 💼 **LinkedIn:** [linkedin.com/in/tussharlingagiri](https://www.linkedin.com/in/tussharlingagiri)
+- 📧 **Email:** [tussharlion@gmail.com](mailto:tussharlion@gmail.com)
+- 📍 **Location:** Glasgow, UK
